@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+/* Fixed */
+.fixed {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #3ec6e0;
+    color: white;
+    padding: 10px 0;
+    font-weight: bold;
+}
+
+/* Heading */
+h1 {
+    margin-top: 80px;
+    font-size: 40px;
+    color: #444;
+}
+
+/* Main container */
+.container {
+    width: 80%;
+    margin: 40px auto;
+    border: 2px solid #ccc;
+    padding: 40px 0;
+    position: relative;
+    background: white;
+}
+
+/* Relative */
+.relative {
+    position: relative;
+    background: #9be2b4;
+    padding: 20px;
+    width: 80%;
+    margin: 20px auto;
+    font-weight: bold;
+}
+
+/* Absolute */
+.absolute {
+    position: absolute;
+    right: 60px;
+    top: 20px;
+    background: #e8c48f;
+    padding: 20px;
+    font-weight: bold;
+    border: 1px solid #aaa;
+}
+
+/* Static */
+.static {
+    background: #9aa3ad;
+    padding: 20px;
+    width: 80%;
+    margin: 40px auto;
+    font-weight: bold;
+    color: white;
+}

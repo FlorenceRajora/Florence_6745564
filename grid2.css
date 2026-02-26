@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/*  MAIN CHANGE HERE */
+.container {
+    width: 95%;
+    height: 95vh;
+    background: #ffffff;
+    padding: 10px;
+
+    display: flex;
+    flex-direction: column;   /*  Now vertical */
+    gap: 10px;
+}
+
+/* Each row */
+.col {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+}
+
+/* Make first tall box behave like row */
+.tall {
+    flex: 1;
+}
+
+/* Box styling */
+.box {
+    background: linear-gradient(135deg, #3b82f6, #af1e7a);
+    border: 3px solid #ffffff;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+/* Width adjustments */
+.thin {
+    flex: 0.6;
+}

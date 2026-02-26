@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Feedback Form</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding-top:50px;
+}
+
+form{
+    background:#1e293b;
+    padding:25px;
+    width:350px;
+    margin:auto;
+    border-radius:10px;
+}
+
+input, textarea, select{
+    width:90%;
+    padding:8px;
+    margin:8px 0;
+    border-radius:5px;
+    border:none;
+}
+
+button{
+    background:#38bdf8;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0ea5e9;
+}
+
+a{
+    color:#38bdf8;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Feedback Form</h1>
+
+<form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+
+    <select>
+        <option>Rate My Portfolio</option>
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+    </select>
+
+    <textarea placeholder="Your Feedback"></textarea>
+
+    <button type="submit">Submit Feedback</button>
+</form>
+
+<br>
+<a href="portfolio.html">⬅ Back to Portfolio</a>
+
+</body>
+</html>

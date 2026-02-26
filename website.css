@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470") no-repeat center/cover;
+    height: 100vh;
+    color: white;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo {
+    color: orange;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+.search-box input {
+    padding: 7px;
+    border: none;
+}
+
+.search-box button {
+    padding: 7px 12px;
+    background: orange;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Main Section */
+.main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+/* Left Content */
+.content {
+    width: 55%;
+}
+
+.content h1 {
+    font-size: 48px;
+}
+
+.content span {
+    color: orange;
+}
+
+.content p {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.join-btn {
+    padding: 12px 25px;
+    background: orange;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Login Box */
+.login-box {
+    width: 300px;
+    background: rgba(0,0,0,0.7);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.login-box h2 {
+    background: white;
+    color: orange;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid orange;
+    color: white;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    background: orange;
+    border: none;
+    margin-top: 15px;
+    color: white;
+    cursor: pointer;
+}
+
+.signup span {
+    color: orange;
+}
+
+.icons span {
+    margin: 0 5px;
+    font-size: 18px;
+}
